@@ -1,10 +1,10 @@
 {
  "sig": {
   "last_bar": {
-   "5m": "2026-11-26 00:06:59+00:00",
-   "15m": "2026-11-26 00:00:00+00:00",
-   "1h": "2026-11-27 18:00:00+00:00",
-   "4h": "2026-11-27 12:00:00+00:00"
+   "5m": "2026-11-30 02:34:41+00:00",
+   "15m": "2026-11-30 02:15:00+00:00",
+   "1h": "2026-11-30 01:00:00+00:00",
+   "4h": "2026-11-29 20:00:00+00:00"
   },
   "last_sent": {
    "1h": {
@@ -113,7 +113,10 @@
    "f3185401f915",
    "98c2bdd11643",
    "3dc9aa4848c0",
-   "ccba5177f2e7"
+   "ccba5177f2e7",
+   "d1f2a93b1b4e",
+   "af4fb7b0f195",
+   "2b8d2b302bcc"
   ],
   "base": {
    "2026-11-05T13:30:00+00:00|claims": {
@@ -136,12 +139,12 @@
   "mkt": {},
   "heads": {
    "count": {
-    "day": "2026-11-27",
-    "n": 5
+    "day": "2026-11-30",
+    "n": 3
    },
-   "Central Bank Gold Purchases": "2026-11-27T10:26:43.024115+00:00",
-   "Gold ETF Inflows / Outflows": "2026-11-27T01:55:18.102732+00:00",
-   "China Economic News": "2026-11-27T10:26:43.024115+00:00",
+   "Central Bank Gold Purchases": "2026-11-30T02:44:51.158820+00:00",
+   "Gold ETF Inflows / Outflows": "2026-11-30T02:44:51.158820+00:00",
+   "China Economic News": "2026-11-30T02:44:51.158820+00:00",
    "Geopolitical / War": "2026-11-27T19:35:12.806669+00:00"
   },
   "log": [
@@ -304,63 +307,105 @@
   ]
  },
  "cal": {
-  "fetched": "2026-11-27T19:35:12.949696+00:00",
+  "fetched": "2026-11-30T02:44:51.436031+00:00",
   "events": [
    {
-    "id": "Core PCE Price Index m/m|2026-11-25T13:30:00+00:00",
-    "time": "2026-11-25T13:30:00+00:00",
-    "title": "Core PCE Price Index m/m",
-    "country": "USD",
-    "impact": "High",
-    "forecast": "0.3%",
-    "previous": "0.3%",
-    "actual": "",
-    "label": "US PCE Inflation",
-    "tier": "Very High",
-    "kind": "pce",
-    "vh": true
-   },
-   {
-    "id": "Prelim GDP q/q|2026-11-25T13:30:00+00:00",
-    "time": "2026-11-25T13:30:00+00:00",
-    "title": "Prelim GDP q/q",
-    "country": "USD",
-    "impact": "High",
-    "forecast": "3.5%",
-    "previous": "3.4%",
-    "actual": "",
-    "label": "US GDP",
-    "tier": "High",
-    "kind": "gdp",
-    "vh": false
-   },
-   {
-    "id": "Prelim GDP Price Index q/q|2026-11-25T13:30:00+00:00",
-    "time": "2026-11-25T13:30:00+00:00",
-    "title": "Prelim GDP Price Index q/q",
+    "id": "ISM Manufacturing PMI|2026-12-01T15:00:00+00:00",
+    "time": "2026-12-01T15:00:00+00:00",
+    "title": "ISM Manufacturing PMI",
     "country": "USD",
     "impact": "Medium",
-    "forecast": "2.3%",
-    "previous": "2.3%",
+    "forecast": "55.2",
+    "previous": "55.5",
     "actual": "",
-    "label": "US GDP",
+    "label": "ISM PMI",
     "tier": "High",
-    "kind": "gdp",
+    "kind": "ism",
     "vh": false
    },
    {
-    "id": "Unemployment Claims|2026-11-25T13:30:00+00:00",
-    "time": "2026-11-25T13:30:00+00:00",
+    "id": "JOLTS Job Openings|2026-12-01T15:00:00+00:00",
+    "time": "2026-12-01T15:00:00+00:00",
+    "title": "JOLTS Job Openings",
+    "country": "USD",
+    "impact": "Medium",
+    "forecast": "7.49M",
+    "previous": "7.52M",
+    "actual": "",
+    "label": "JOLTS Job Openings",
+    "tier": "High",
+    "kind": "jolts",
+    "vh": false
+   },
+   {
+    "id": "ISM Manufacturing Prices|2026-12-01T15:00:00+00:00",
+    "time": "2026-12-01T15:00:00+00:00",
+    "title": "ISM Manufacturing Prices",
+    "country": "USD",
+    "impact": "Low",
+    "forecast": "71.1",
+    "previous": "75.2",
+    "actual": "",
+    "label": "ISM PMI",
+    "tier": "High",
+    "kind": "ism",
+    "vh": false
+   },
+   {
+    "id": "Unemployment Claims|2026-12-03T13:30:00+00:00",
+    "time": "2026-12-03T13:30:00+00:00",
     "title": "Unemployment Claims",
     "country": "USD",
     "impact": "Low",
-    "forecast": "201K",
-    "previous": "203K",
+    "forecast": "188K",
+    "previous": "189K",
     "actual": "",
     "label": "Initial Jobless Claims",
     "tier": "Medium-High",
     "kind": "claims",
     "vh": false
+   },
+   {
+    "id": "ISM Services PMI|2026-12-03T15:00:00+00:00",
+    "time": "2026-12-03T15:00:00+00:00",
+    "title": "ISM Services PMI",
+    "country": "USD",
+    "impact": "Medium",
+    "forecast": "54.6",
+    "previous": "54.5",
+    "actual": "",
+    "label": "ISM PMI",
+    "tier": "High",
+    "kind": "ism",
+    "vh": false
+   },
+   {
+    "id": "Non-Farm Employment Change|2026-12-04T13:30:00+00:00",
+    "time": "2026-12-04T13:30:00+00:00",
+    "title": "Non-Farm Employment Change",
+    "country": "USD",
+    "impact": "High",
+    "forecast": "92K",
+    "previous": "165K",
+    "actual": "",
+    "label": "US NFP",
+    "tier": "Very High",
+    "kind": "nfp",
+    "vh": true
+   },
+   {
+    "id": "Unemployment Rate|2026-12-04T13:30:00+00:00",
+    "time": "2026-12-04T13:30:00+00:00",
+    "title": "Unemployment Rate",
+    "country": "USD",
+    "impact": "High",
+    "forecast": "4.1%",
+    "previous": "4.1%",
+    "actual": "",
+    "label": "US Unemployment Rate",
+    "tier": "Very High",
+    "kind": "unemp",
+    "vh": true
    }
   ]
  },
