@@ -1,10 +1,10 @@
 {
  "sig": {
   "last_bar": {
-   "5m": "2026-12-04 18:09:50+00:00",
-   "15m": "2026-12-04 18:00:00+00:00",
-   "1h": "2026-12-04 17:00:00+00:00",
-   "4h": "2026-12-04 12:00:00+00:00"
+   "5m": "2026-12-07 02:36:38+00:00",
+   "15m": "2026-12-07 02:30:00+00:00",
+   "1h": "2026-12-07 01:00:00+00:00",
+   "4h": "2026-12-06 20:00:00+00:00"
   },
   "last_sent": {
    "1h": {
@@ -134,7 +134,11 @@
    "89ad38f73a89",
    "56952cbebe28",
    "a6134554dc46",
-   "e40240950371"
+   "e40240950371",
+   "433d0babf616",
+   "8805acee29ee",
+   "9129d8cae577",
+   "1036e3117806"
   ],
   "base": {
    "2026-11-05T13:30:00+00:00|claims": {
@@ -157,13 +161,13 @@
   "mkt": {},
   "heads": {
    "count": {
-    "day": "2026-12-04",
-    "n": 2
+    "day": "2026-12-07",
+    "n": 4
    },
-   "Central Bank Gold Purchases": "2026-12-04T18:19:53.286514+00:00",
-   "Gold ETF Inflows / Outflows": "2026-12-03T17:59:41.538876+00:00",
-   "China Economic News": "2026-12-04T09:34:44.302693+00:00",
-   "Geopolitical / War": "2026-12-01T02:49:03.043650+00:00"
+   "Central Bank Gold Purchases": "2026-12-07T02:46:49.712942+00:00",
+   "Gold ETF Inflows / Outflows": "2026-12-07T02:46:49.712942+00:00",
+   "China Economic News": "2026-12-07T02:46:49.712942+00:00",
+   "Geopolitical / War": "2026-12-07T02:46:49.712942+00:00"
   },
   "log": [
    {
@@ -414,105 +418,133 @@
   ]
  },
  "cal": {
-  "fetched": "2026-12-04T18:19:53.393472+00:00",
+  "fetched": "2026-12-07T02:46:49.761272+00:00",
   "events": [
    {
-    "id": "ISM Manufacturing PMI|2026-12-01T15:00:00+00:00",
-    "time": "2026-12-01T15:00:00+00:00",
-    "title": "ISM Manufacturing PMI",
+    "id": "Federal Funds Rate|2026-12-09T19:00:00+00:00",
+    "time": "2026-12-09T19:00:00+00:00",
+    "title": "Federal Funds Rate",
     "country": "USD",
-    "impact": "Medium",
-    "forecast": "55.0",
-    "previous": "55.5",
+    "impact": "High",
+    "forecast": "4.25%",
+    "previous": "4.00%",
     "actual": "",
-    "label": "ISM PMI",
-    "tier": "High",
-    "kind": "ism",
-    "vh": false
+    "label": "FOMC",
+    "tier": "Very High",
+    "kind": "fomc",
+    "vh": true
    },
    {
-    "id": "JOLTS Job Openings|2026-12-01T15:00:00+00:00",
-    "time": "2026-12-01T15:00:00+00:00",
-    "title": "JOLTS Job Openings",
+    "id": "FOMC Economic Projections|2026-12-09T19:00:00+00:00",
+    "time": "2026-12-09T19:00:00+00:00",
+    "title": "FOMC Economic Projections",
     "country": "USD",
-    "impact": "Medium",
-    "forecast": "7.44M",
-    "previous": "7.52M",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
     "actual": "",
-    "label": "JOLTS Job Openings",
-    "tier": "High",
-    "kind": "jolts",
-    "vh": false
+    "label": "FOMC",
+    "tier": "Very High",
+    "kind": "fomc",
+    "vh": true
    },
    {
-    "id": "ISM Manufacturing Prices|2026-12-01T15:00:00+00:00",
-    "time": "2026-12-01T15:00:00+00:00",
-    "title": "ISM Manufacturing Prices",
+    "id": "FOMC Statement|2026-12-09T19:00:00+00:00",
+    "time": "2026-12-09T19:00:00+00:00",
+    "title": "FOMC Statement",
     "country": "USD",
-    "impact": "Low",
-    "forecast": "71.4",
-    "previous": "75.2",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
     "actual": "",
-    "label": "ISM PMI",
-    "tier": "High",
-    "kind": "ism",
-    "vh": false
+    "label": "FOMC",
+    "tier": "Very High",
+    "kind": "fomc",
+    "vh": true
    },
    {
-    "id": "Unemployment Claims|2026-12-03T13:30:00+00:00",
-    "time": "2026-12-03T13:30:00+00:00",
+    "id": "FOMC Press Conference|2026-12-09T19:30:00+00:00",
+    "time": "2026-12-09T19:30:00+00:00",
+    "title": "FOMC Press Conference",
+    "country": "USD",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
+    "actual": "",
+    "label": "FOMC",
+    "tier": "Very High",
+    "kind": "fomc",
+    "vh": true
+   },
+   {
+    "id": "Core CPI m/m|2026-12-10T13:30:00+00:00",
+    "time": "2026-12-10T13:30:00+00:00",
+    "title": "Core CPI m/m",
+    "country": "USD",
+    "impact": "High",
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "actual": "",
+    "label": "US CPI / Core CPI",
+    "tier": "Very High",
+    "kind": "cpi",
+    "vh": true
+   },
+   {
+    "id": "Core CPI y/y|2026-12-10T13:30:00+00:00",
+    "time": "2026-12-10T13:30:00+00:00",
+    "title": "Core CPI y/y",
+    "country": "USD",
+    "impact": "High",
+    "forecast": "2.9%",
+    "previous": "2.6%",
+    "actual": "",
+    "label": "US CPI / Core CPI",
+    "tier": "Very High",
+    "kind": "cpi",
+    "vh": true
+   },
+   {
+    "id": "CPI m/m|2026-12-10T13:30:00+00:00",
+    "time": "2026-12-10T13:30:00+00:00",
+    "title": "CPI m/m",
+    "country": "USD",
+    "impact": "High",
+    "forecast": "-0.1%",
+    "previous": "0.4%",
+    "actual": "",
+    "label": "US CPI / Core CPI",
+    "tier": "Very High",
+    "kind": "cpi",
+    "vh": true
+   },
+   {
+    "id": "CPI y/y|2026-12-10T13:30:00+00:00",
+    "time": "2026-12-10T13:30:00+00:00",
+    "title": "CPI y/y",
+    "country": "USD",
+    "impact": "High",
+    "forecast": "3.7%",
+    "previous": "3.7%",
+    "actual": "",
+    "label": "US CPI / Core CPI",
+    "tier": "Very High",
+    "kind": "cpi",
+    "vh": true
+   },
+   {
+    "id": "Unemployment Claims|2026-12-10T13:30:00+00:00",
+    "time": "2026-12-10T13:30:00+00:00",
     "title": "Unemployment Claims",
     "country": "USD",
     "impact": "Low",
-    "forecast": "192K",
-    "previous": "189K",
+    "forecast": "193K",
+    "previous": "181K",
     "actual": "",
     "label": "Initial Jobless Claims",
     "tier": "Medium-High",
     "kind": "claims",
     "vh": false
-   },
-   {
-    "id": "ISM Services PMI|2026-12-03T15:00:00+00:00",
-    "time": "2026-12-03T15:00:00+00:00",
-    "title": "ISM Services PMI",
-    "country": "USD",
-    "impact": "Medium",
-    "forecast": "54.6",
-    "previous": "54.5",
-    "actual": "",
-    "label": "ISM PMI",
-    "tier": "High",
-    "kind": "ism",
-    "vh": false
-   },
-   {
-    "id": "Non-Farm Employment Change|2026-12-04T13:30:00+00:00",
-    "time": "2026-12-04T13:30:00+00:00",
-    "title": "Non-Farm Employment Change",
-    "country": "USD",
-    "impact": "High",
-    "forecast": "92K",
-    "previous": "165K",
-    "actual": "",
-    "label": "US NFP",
-    "tier": "Very High",
-    "kind": "nfp",
-    "vh": true
-   },
-   {
-    "id": "Unemployment Rate|2026-12-04T13:30:00+00:00",
-    "time": "2026-12-04T13:30:00+00:00",
-    "title": "Unemployment Rate",
-    "country": "USD",
-    "impact": "High",
-    "forecast": "4.1%",
-    "previous": "4.1%",
-    "actual": "",
-    "label": "US Unemployment Rate",
-    "tier": "Very High",
-    "kind": "unemp",
-    "vh": true
    }
   ]
  },
