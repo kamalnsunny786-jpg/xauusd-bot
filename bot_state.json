@@ -1,10 +1,10 @@
 {
  "sig": {
   "last_bar": {
-   "5m": "2026-12-11 07:31:41+00:00",
-   "15m": "2026-12-11 07:15:00+00:00",
-   "1h": "2026-12-11 06:00:00+00:00",
-   "4h": "2026-12-11 00:00:00+00:00"
+   "5m": "2026-12-14 09:13:02+00:00",
+   "15m": "2026-12-14 09:00:00+00:00",
+   "1h": "2026-12-14 08:00:00+00:00",
+   "4h": "2026-12-14 04:00:00+00:00"
   },
   "last_sent": {
    "1h": {
@@ -156,7 +156,9 @@
    "3f77cc4eb219",
    "558e9d0e1e3c",
    "5092bff97bdc",
-   "755a35296e09"
+   "755a35296e09",
+   "126e0f4aae11",
+   "d73c1c66d72f"
   ],
   "base": {
    "2026-11-05T13:30:00+00:00|claims": {
@@ -179,12 +181,12 @@
   "mkt": {},
   "heads": {
    "count": {
-    "day": "2026-12-11",
-    "n": 3
+    "day": "2026-12-14",
+    "n": 2
    },
-   "Central Bank Gold Purchases": "2026-12-11T07:41:43.521155+00:00",
+   "Central Bank Gold Purchases": "2026-12-14T09:23:10.648896+00:00",
    "Gold ETF Inflows / Outflows": "2026-12-11T07:41:43.521155+00:00",
-   "China Economic News": "2026-12-11T07:41:43.521155+00:00",
+   "China Economic News": "2026-12-14T09:23:10.648896+00:00",
    "Geopolitical / War": "2026-12-10T15:20:38.556170+00:00"
   },
   "log": [
@@ -502,128 +504,44 @@
   ]
  },
  "cal": {
-  "fetched": "2026-12-11T07:41:43.585549+00:00",
+  "fetched": "2026-12-14T09:23:10.683657+00:00",
   "events": [
    {
-    "id": "Federal Funds Rate|2026-12-09T19:00:00+00:00",
-    "time": "2026-12-09T19:00:00+00:00",
-    "title": "Federal Funds Rate",
-    "country": "USD",
-    "impact": "High",
-    "forecast": "4.25%",
-    "previous": "4.00%",
-    "actual": "",
-    "label": "FOMC",
-    "tier": "Very High",
-    "kind": "fomc",
-    "vh": true
-   },
-   {
-    "id": "FOMC Economic Projections|2026-12-09T19:00:00+00:00",
-    "time": "2026-12-09T19:00:00+00:00",
-    "title": "FOMC Economic Projections",
-    "country": "USD",
-    "impact": "High",
-    "forecast": "",
-    "previous": "",
-    "actual": "",
-    "label": "FOMC",
-    "tier": "Very High",
-    "kind": "fomc",
-    "vh": true
-   },
-   {
-    "id": "FOMC Statement|2026-12-09T19:00:00+00:00",
-    "time": "2026-12-09T19:00:00+00:00",
-    "title": "FOMC Statement",
-    "country": "USD",
-    "impact": "High",
-    "forecast": "",
-    "previous": "",
-    "actual": "",
-    "label": "FOMC",
-    "tier": "Very High",
-    "kind": "fomc",
-    "vh": true
-   },
-   {
-    "id": "FOMC Press Conference|2026-12-09T19:30:00+00:00",
-    "time": "2026-12-09T19:30:00+00:00",
-    "title": "FOMC Press Conference",
-    "country": "USD",
-    "impact": "High",
-    "forecast": "",
-    "previous": "",
-    "actual": "",
-    "label": "FOMC",
-    "tier": "Very High",
-    "kind": "fomc",
-    "vh": true
-   },
-   {
-    "id": "Core CPI m/m|2026-12-10T13:30:00+00:00",
-    "time": "2026-12-10T13:30:00+00:00",
-    "title": "Core CPI m/m",
+    "id": "Core PPI m/m|2026-12-15T13:30:00+00:00",
+    "time": "2026-12-15T13:30:00+00:00",
+    "title": "Core PPI m/m",
     "country": "USD",
     "impact": "High",
     "forecast": "0.2%",
     "previous": "0.3%",
     "actual": "",
-    "label": "US CPI / Core CPI",
-    "tier": "Very High",
-    "kind": "cpi",
-    "vh": true
+    "label": "US PPI",
+    "tier": "High",
+    "kind": "ppi",
+    "vh": false
    },
    {
-    "id": "Core CPI y/y|2026-12-10T13:30:00+00:00",
-    "time": "2026-12-10T13:30:00+00:00",
-    "title": "Core CPI y/y",
+    "id": "PPI m/m|2026-12-15T13:30:00+00:00",
+    "time": "2026-12-15T13:30:00+00:00",
+    "title": "PPI m/m",
     "country": "USD",
     "impact": "High",
-    "forecast": "2.9%",
-    "previous": "2.6%",
+    "forecast": "-0.2%",
+    "previous": "0.3%",
     "actual": "",
-    "label": "US CPI / Core CPI",
-    "tier": "Very High",
-    "kind": "cpi",
-    "vh": true
+    "label": "US PPI",
+    "tier": "High",
+    "kind": "ppi",
+    "vh": false
    },
    {
-    "id": "CPI m/m|2026-12-10T13:30:00+00:00",
-    "time": "2026-12-10T13:30:00+00:00",
-    "title": "CPI m/m",
-    "country": "USD",
-    "impact": "High",
-    "forecast": "-0.1%",
-    "previous": "0.4%",
-    "actual": "",
-    "label": "US CPI / Core CPI",
-    "tier": "Very High",
-    "kind": "cpi",
-    "vh": true
-   },
-   {
-    "id": "CPI y/y|2026-12-10T13:30:00+00:00",
-    "time": "2026-12-10T13:30:00+00:00",
-    "title": "CPI y/y",
-    "country": "USD",
-    "impact": "High",
-    "forecast": "3.7%",
-    "previous": "3.7%",
-    "actual": "",
-    "label": "US CPI / Core CPI",
-    "tier": "Very High",
-    "kind": "cpi",
-    "vh": true
-   },
-   {
-    "id": "Unemployment Claims|2026-12-10T13:30:00+00:00",
-    "time": "2026-12-10T13:30:00+00:00",
+    "id": "Unemployment Claims|2026-12-17T13:30:00+00:00",
+    "time": "2026-12-17T13:30:00+00:00",
     "title": "Unemployment Claims",
     "country": "USD",
     "impact": "Low",
-    "forecast": "192K",
-    "previous": "181K",
+    "forecast": "195K",
+    "previous": "193K",
     "actual": "",
     "label": "Initial Jobless Claims",
     "tier": "Medium-High",
