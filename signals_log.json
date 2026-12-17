@@ -186,5 +186,28 @@
   "tp_hit": 0,
   "result": "loss",
   "r": -1.0
+ },
+ {
+  "id": "5m-1797495597",
+  "time": "2026-12-17T08:19:57.947128+00:00",
+  "tf": "5m",
+  "dir": -1,
+  "entry": 3691.0,
+  "sl": 3693.98,
+  "tp1": 3686.53,
+  "tp2": 3683.54,
+  "tp3": 3679.07,
+  "score": 8.0,
+  "grade": "B",
+  "names": [
+   "Market Structure Shift (MSS)",
+   "Double Top",
+   "False Breakout",
+   "Displacement"
+  ],
+  "status": "open",
+  "tp_hit": 0,
+  "result": "open",
+  "r": 0.0
  }
 ]
