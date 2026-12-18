@@ -209,5 +209,29 @@
   "tp_hit": 0,
   "result": "loss",
   "r": -1.0
+ },
+ {
+  "id": "1h-1797622971",
+  "time": "2026-12-18T19:42:51.256220+00:00",
+  "tf": "1h",
+  "dir": -1,
+  "entry": 3672.9,
+  "sl": 3685.11,
+  "tp1": 3654.58,
+  "tp2": 3642.37,
+  "tp3": 3624.05,
+  "score": 9.0,
+  "grade": "A",
+  "names": [
+   "Support and Resistance Flip",
+   "Breaker Block",
+   "False Breakout",
+   "Gravestone Doji",
+   "Inducement"
+  ],
+  "status": "open",
+  "tp_hit": 0,
+  "result": "open",
+  "r": 0.0
  }
 ]
