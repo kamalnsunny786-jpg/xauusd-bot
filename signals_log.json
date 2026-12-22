@@ -233,5 +233,27 @@
   "tp_hit": 0,
   "result": "loss",
   "r": -1.0
+ },
+ {
+  "id": "1h-1797962243",
+  "time": "2026-12-22T17:57:23.730001+00:00",
+  "tf": "1h",
+  "dir": -1,
+  "entry": 3612.6,
+  "sl": 3635.61,
+  "tp1": 3578.09,
+  "tp2": 3555.08,
+  "tp3": 3520.56,
+  "score": 6.8,
+  "grade": "B",
+  "names": [
+   "Evening Star",
+   "False Breakout",
+   "Inducement"
+  ],
+  "status": "open",
+  "tp_hit": 0,
+  "result": "open",
+  "r": 0.0
  }
 ]
