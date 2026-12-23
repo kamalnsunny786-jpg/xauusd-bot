@@ -1,10 +1,10 @@
 {
  "sig": {
   "last_bar": {
-   "5m": "2026-12-23 09:30:15+00:00",
-   "15m": "2026-12-23 09:15:00+00:00",
-   "1h": "2026-12-23 08:00:00+00:00",
-   "4h": "2026-12-23 04:00:00+00:00"
+   "5m": "2026-12-23 16:42:33+00:00",
+   "15m": "2026-12-23 16:30:00+00:00",
+   "1h": "2026-12-23 15:00:00+00:00",
+   "4h": "2026-12-23 12:00:00+00:00"
   },
   "last_sent": {
    "1h": {
@@ -44,10 +44,12 @@
    "2026-12-09T19:30:00+00:00|fomc",
    "2026-12-10T13:30:00+00:00|claims",
    "2026-12-10T13:30:00+00:00|cpi",
-   "2026-12-17T13:30:00+00:00|claims"
+   "2026-12-17T13:30:00+00:00|claims",
+   "2026-12-23T13:30:00+00:00|claims",
+   "2026-12-23T13:30:00+00:00|gdp",
+   "2026-12-23T13:30:00+00:00|pce"
   ],
   "seen": [
-   "50f5eeeac5f5",
    "ffe8c1147db8",
    "649d5dc6c841",
    "c1ffada47305",
@@ -167,7 +169,8 @@
    "f6c7cca5cf9f",
    "8f20f00af504",
    "f9e7e8609999",
-   "abf786ea3076"
+   "abf786ea3076",
+   "7166d18c5192"
   ],
   "base": {
    "2026-11-05T13:30:00+00:00|claims": {
@@ -191,11 +194,11 @@
   "heads": {
    "count": {
     "day": "2026-12-23",
-    "n": 3
+    "n": 4
    },
    "Central Bank Gold Purchases": "2026-12-23T09:40:18.528256+00:00",
    "Gold ETF Inflows / Outflows": "2026-12-23T02:58:04.564143+00:00",
-   "China Economic News": "2026-12-23T02:58:04.564143+00:00",
+   "China Economic News": "2026-12-23T16:52:38.913851+00:00",
    "Geopolitical / War": "2026-12-18T19:42:54.235167+00:00"
   },
   "log": [
@@ -524,11 +527,63 @@
      }
     ],
     "react": "Gold reaction: -18.00$ (-0.49%)  |  range 3680-3705"
+   },
+   {
+    "time": "2026-12-23T13:30:00+00:00",
+    "label": "Initial Jobless Claims",
+    "tier": "Medium-High",
+    "rows": [
+     {
+      "title": "Unemployment Claims",
+      "actual": "",
+      "forecast": "190K",
+      "previous": "181K",
+      "kind": "claims"
+     }
+    ],
+    "react": "Gold reaction: -9.60$ (-0.27%)  |  range 3582-3613"
+   },
+   {
+    "time": "2026-12-23T13:30:00+00:00",
+    "label": "US GDP",
+    "tier": "High",
+    "rows": [
+     {
+      "title": "Final GDP q/q",
+      "actual": "",
+      "forecast": "4.3%",
+      "previous": "4.3%",
+      "kind": "gdp"
+     },
+     {
+      "title": "Final GDP Price Index q/q",
+      "actual": "",
+      "forecast": "1.9%",
+      "previous": "1.9%",
+      "kind": "gdp"
+     }
+    ],
+    "react": "Gold reaction: -9.60$ (-0.27%)  |  range 3582-3613"
+   },
+   {
+    "time": "2026-12-23T13:30:00+00:00",
+    "label": "US PCE Inflation",
+    "tier": "Very High",
+    "rows": [
+     {
+      "title": "Core PCE Price Index m/m",
+      "actual": "",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "kind": "pce"
+     }
+    ],
+    "react": "Gold reaction: -9.60$ (-0.27%)  |  range 3582-3613"
    }
   ]
  },
  "cal": {
-  "fetched": "2026-12-23T09:40:18.553000+00:00",
+  "fetched": "2026-12-23T16:52:38.957341+00:00",
   "events": [
    {
     "id": "Core PCE Price Index m/m|2026-12-23T13:30:00+00:00",
@@ -573,8 +628,8 @@
     "vh": false
    },
    {
-    "id": "Unemployment Claims|2026-12-24T13:30:00+00:00",
-    "time": "2026-12-24T13:30:00+00:00",
+    "id": "Unemployment Claims|2026-12-23T13:30:00+00:00",
+    "time": "2026-12-23T13:30:00+00:00",
     "title": "Unemployment Claims",
     "country": "USD",
     "impact": "Low",
